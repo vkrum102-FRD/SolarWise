@@ -1,0 +1,1077 @@
+/*
+   CALCULATOR PAGE
+*/
+
+.logo-text {
+    font-size: 20px;
+    font-weight: 800;
+    color: #12372a;
+}
+
+
+
+.logo-text span {
+    color: #16a34a;
+}
+
+
+
+/* Footer logo */
+.footer .logo-text {
+    color: #fff;
+}
+
+.footer .logo-text span {
+    color: #FACC15;
+}
+.mobile-menu-btn {
+    display: none;
+    border: none;
+    background: transparent;
+    font-size: 26px;
+    color: #12372a;
+    cursor: pointer;
+}
+.calculator-hero {
+    padding: 80px 0 50px;
+    background: #f8fafc;
+}
+
+.calculator-heading {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border-radius: 50px;
+    background: #dcfce7;
+    color: #15803d;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.calculator-heading h1 {
+    margin: 20px 0 16px;
+    font-size: 48px;
+    line-height: 1.1;
+    color: #12372a;
+}
+
+.calculator-heading h1 span {
+    color: #16a34a;
+}
+
+.calculator-heading p {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/*
+   CALCULATOR SECTION
+*/
+
+.calculator-section {
+    padding: 60px 0;
+    background: #f8fafc;
+}
+
+.calculator-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+
+/*
+   CARDS
+*/
+
+.calculator-card,
+.summary-card {
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.card-header h2 {
+    margin: 0 0 7px;
+    color: #12372a;
+    font-size: 21px;
+}
+
+.card-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.card-header-icon {
+    font-size: 28px;
+    color: #16a34a;
+}
+
+
+/*
+   FORM
+*/
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #1e293b;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-group label span {
+    color: #64748b;
+    font-weight: 400;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 48px;
+    padding: 0 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #1e293b;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #16a34a;
+    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.1);
+}
+
+.form-group input::placeholder {
+    color: #94a3b8;
+}
+
+
+/*
+   INPUT WITH UNIT
+*/
+
+.input-with-unit {
+    position: relative;
+}
+
+.input-with-unit input {
+    padding-right: 65px;
+}
+
+.input-with-unit span {
+    position: absolute;
+    top: 50%;
+    right: 14px;
+    transform: translateY(-50%);
+    color: #64748b;
+    font-size: 13px;
+    pointer-events: none;
+}
+
+
+/*
+   FORM ROW
+*/
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+
+/*
+   ADD BUTTON
+*/
+
+.add-appliance-btn {
+    width: 100%;
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    background: #16a34a;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s ease,
+                transform 0.2s ease;
+}
+
+.add-appliance-btn:hover {
+    background: #15803d;
+    transform: translateY(-1px);
+}
+
+.add-appliance-btn i {
+    font-size: 19px;
+}
+
+
+/*
+   SUMMARY
+*/
+
+.summary-card {
+    position: sticky;
+    top: 30px;
+}
+
+.summary-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px;
+    margin-bottom: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.summary-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: #dcfce7;
+    color: #16a34a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.summary-icon i {
+    font-size: 21px;
+}
+
+.summary-item span {
+    display: block;
+    margin-bottom: 4px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.summary-item strong {
+    color: #12372a;
+    font-size: 19px;
+}
+
+
+/*
+   TARIFF
+*/
+
+.tariff-group {
+    margin-top: 24px;
+}
+
+
+/*
+   COST BOX
+*/
+
+.cost-box {
+    margin-top: 24px;
+    padding: 22px;
+    border-radius: 12px;
+    background: #12372a;
+    color: #ffffff;
+}
+
+.cost-box span {
+    display: block;
+    margin-bottom: 8px;
+    color: #bbf7d0;
+    font-size: 13px;
+}
+
+.cost-box strong {
+    font-size: 28px;
+}
+
+
+/*
+   APPLIANCES SECTION
+*/
+
+.appliances-section {
+    padding: 20px 0 80px;
+    background: #f8fafc;
+}
+
+.section-heading-left {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.section-heading-left h2 {
+    margin: 14px 0 0;
+    color: #12372a;
+    font-size: 30px;
+}
+
+#appliance-count {
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+/*
+   TABLE
+*/
+
+.appliance-table-wrapper {
+    overflow-x: auto;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+}
+
+.appliance-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 700px;
+}
+
+.appliance-table th,
+.appliance-table td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.appliance-table th {
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.appliance-table td {
+    color: #1e293b;
+    font-size: 14px;
+}
+
+.appliance-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/*
+   DELETE BUTTON
+*/
+
+.delete-btn {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 8px;
+    background: #fee2e2;
+    color: #dc2626;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.delete-btn:hover {
+    background: #fecaca;
+}
+
+.delete-btn i {
+    font-size: 18px;
+}
+
+
+/*
+   EMPTY STATE
+*/
+
+.empty-state {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.empty-state i {
+    display: inline-flex;
+    margin-bottom: 15px;
+    color: #16a34a;
+    font-size: 42px;
+}
+
+.empty-state h3 {
+    margin: 0 0 8px;
+    color: #12372a;
+    font-size: 18px;
+}
+
+.empty-state p {
+    max-width: 450px;
+    margin: 0 auto;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.container-footer-container p {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 13px;
+}
+
+
+/*
+   RESPONSIVE
+*/
+
+@media (max-width: 850px) {
+
+     .mobile-menu-btn {
+        display: block;
+    }
+
+
+    .calculator-heading h1 {
+        font-size: 40px;
+    }
+
+    .calculator-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .summary-card {
+        position: static;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .calculator-hero {
+        padding: 60px 0 40px;
+    }
+
+    .calculator-heading h1 {
+        font-size: 32px;
+    }
+
+    .calculator-heading p {
+        font-size: 14px;
+    }
+
+    .calculator-card,
+    .summary-card {
+        padding: 20px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .section-heading-left {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .section-heading-left h2 {
+        font-size: 25px;
+    }
+
+    .cost-box strong {
+        font-size: 24px;
+    }
+
+}
+
+/* ===============================
+   SOLAR ESTIMATOR
+================================ */
+
+.solar-estimator {
+    padding: 80px 0;
+    background: #f8fafc;
+}
+
+.solar-estimator .section-heading {
+    margin-bottom: 40px;
+}
+
+.solar-estimator .section-heading > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #16a34a;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.solar-estimator .section-heading h2 span {
+    color: #16a34a;
+}
+
+.solar-estimator-card {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.solar-result {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+
+    padding: 24px;
+
+    background: #ffffff;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 16px;
+}
+
+.solar-result-icon {
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: #f0fdf4;
+
+    color: #16a34a;
+
+    font-size: 24px;
+}
+
+.solar-result-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.solar-result-content span {
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.solar-result-content strong {
+    color: #12372a;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.solar-result-content small {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.solar-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    margin-top: 24px;
+    padding: 18px;
+
+    background: #fffbeb;
+
+    border: 1px solid #fde68a;
+
+    border-radius: 12px;
+}
+
+.solar-note i {
+    color: #d97706;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.solar-note p {
+    margin: 0;
+
+    color: #78350f;
+
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 850px) {
+
+    .solar-estimator-card {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .solar-estimator {
+        padding: 60px 0;
+    }
+
+    .solar-result {
+        padding: 20px;
+    }
+
+    .solar-result-content strong {
+        font-size: 23px;
+    }
+
+}
+
+/*ENERGY BREAKDOWN*/
+
+.energy-breakdown {
+    padding: 80px 0;
+    background: #ffffff;
+}
+
+.energy-breakdown .section-heading {
+    margin-bottom: 40px;
+}
+
+.energy-breakdown .section-heading > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #16a34a;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.energy-breakdown .section-heading h2 span {
+    color: #16a34a;
+}
+
+.energy-breakdown-card {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+}
+
+.energy-breakdown-list {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.breakdown-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.breakdown-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.breakdown-name {
+    color: #1e293b;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.breakdown-value {
+    color: #12372a;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.breakdown-bar {
+    width: 100%;
+    height: 10px;
+    overflow: hidden;
+    background: #e2e8f0;
+    border-radius: 20px;
+}
+
+.breakdown-bar-fill {
+    height: 100%;
+    background: #16a34a;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+.breakdown-empty {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.breakdown-empty i {
+    font-size: 42px;
+    color: #94a3b8;
+}
+
+.breakdown-empty h3 {
+    margin: 15px 0 8px;
+    color: #1e293b;
+    font-size: 18px;
+}
+
+.breakdown-empty p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+/* BREAKDOWN RESPONSIVE */
+
+@media (max-width: 500px) {
+
+    .energy-breakdown {
+        padding: 60px 0;
+    }
+
+    .energy-breakdown-card {
+        padding: 20px;
+    }
+
+    .breakdown-header {
+        gap: 10px;
+    }
+
+}
+
+/* ========================================
+   CLEAR ALL BUTTON
+======================================== */
+
+.clear-all-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 10px 16px;
+
+    background: #ffffff;
+
+    color: #dc2626;
+
+    border: 1px solid #fecaca;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.clear-all-btn:hover {
+    background: #fef2f2;
+
+    border-color: #fca5a5;
+}
+
+.clear-all-btn i {
+    font-size: 16px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 500px) {
+
+    .clear-all-btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+}
+
+/* ========================================
+   REPORT BUTTON
+======================================== */
+
+.report-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.report-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 12px 20px;
+
+    background: #16A34A;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: background 0.2s ease,
+                transform 0.2s ease;
+}
+
+.report-btn:hover {
+    background: #15803D;
+    transform: translateY(-1px);
+}
+
+.report-btn i {
+    font-size: 18px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 500px) {
+
+    .report-actions {
+        justify-content: stretch;
+    }
+
+    .report-btn {
+        width: 100%;
+    }
+
+}
+
+/* ========================================
+   PRINT REPORT
+======================================== */
+
+@media print {
+
+    /* Hide elements that should not appear
+       in the report */
+
+    .navbar,
+    .footer,
+    .menu-button,
+    .theme-toggle,
+    .nav-button,
+    .report-actions,
+    .delete-btn,
+    .add-appliance-btn {
+
+        display: none !important;
+
+    }
+
+
+    /* Remove page backgrounds */
+
+    body {
+
+        background: #ffffff !important;
+        color: #000000 !important;
+
+    }
+
+
+    .calculator-hero {
+
+        padding: 30px 0;
+
+        background: #ffffff !important;
+
+    }
+
+
+    .calculator-section,
+    .appliances-section,
+    .solar-estimator,
+    .energy-breakdown {
+
+        padding: 30px 0;
+
+        background: #ffffff !important;
+
+    }
+
+
+    /* Cards */
+
+    .calculator-card,
+    .summary-card,
+    .solar-result,
+    .energy-breakdown-card {
+
+        box-shadow: none !important;
+
+        border: 1px solid #cccccc !important;
+
+        break-inside: avoid;
+
+    }
+
+
+    /* Hide empty states */
+
+    .empty-state,
+    .breakdown-empty {
+
+        display: none !important;
+
+    }
+
+
+    /* Keep report together */
+
+    .solar-estimator-card {
+
+        grid-template-columns: repeat(3, 1fr);
+
+    }
+
+
+    .solar-note {
+
+        background: #ffffff !important;
+
+        border: 1px solid #cccccc !important;
+
+    }
+
+
+    /* Prevent unnecessary page breaks */
+
+    .appliances-section,
+    .solar-estimator,
+    .energy-breakdown {
+
+        break-inside: avoid;
+
+    }
+
+}
+
+/* ========================================
+   FORM VALIDATION
+======================================== */
+
+.input-error {
+    display: block;
+
+    min-height: 18px;
+
+    margin-top: 5px;
+
+    color: #dc2626;
+
+    font-size: 12px;
+
+    line-height: 1.4;
+}
+
+
+.form-group.has-error input,
+.form-group.has-error select {
+    border-color: #dc2626;
+}
+
+
+.form-group.has-error input:focus,
+.form-group.has-error select:focus {
+    border-color: #dc2626;
+
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+}
+
+/* ========================================
+   ENERGY CHART
+======================================== */
+
+.energy-chart-container {
+    width: 100%;
+    max-width: 420px;
+    height: 320px;
+    margin: 0 auto 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#energy-chart {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 500px) {
+
+    .energy-chart-container {
+        height: 260px;
+        margin-bottom: 30px;
+    }
+
+}

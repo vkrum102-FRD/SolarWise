@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Energy Calculator | SolarWise</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Shared CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Calculator CSS -->
+    <link rel="stylesheet" href="css/calculator.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+        <div class="container nav-content">
+
+            <a href="index.html" class="logo">
+
+                <span class="logo-icon">
+                    <i class="ph ph-sun"></i>
+                </span>
+
+                <span class="logo-text">
+                    Solar<span>Wise</span>
+                </span>
+
+            </a>
+
+            <nav class="nav-links">
+
+                <a href="calculator.html">
+                    Calculator
+                </a>
+
+                <a href="#appliances">
+                   My Appliances
+                </a>
+
+                <a href="#solar-estimator">
+                    Solar Estimate
+                </a>
+
+                <a href="#energy-breakdown">
+                    Energy Insights
+                </a>
+
+            </nav>
+
+            <a href="index.html" class="nav-button">
+                <i class="ph ph-arrow-left"></i>
+                Back to Home
+            </a>
+
+            <button
+                class="theme-toggle"
+                id="theme-toggle"
+                type="button"
+                aria-label="Toggle dark mode"
+            >
+                <i class="ph ph-moon"></i>
+            </button>
+
+            <button class="menu-button" type="button">
+                <i class="ph ph-list"></i>
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- MAIN -->
+
+    <main>
+
+        <!-- Calculator Hero -->
+
+        <section class="calculator-hero">
+
+            <div class="container">
+
+                <div class="calculator-heading">
+
+                    <span class="section-badge">
+                        <i class="ph ph-lightning"></i>
+                        Energy Calculator
+                    </span>
+
+                    <h1>
+                        Understand Your
+                        <span>Energy Usage</span>
+                    </h1>
+
+                    <p>
+                        Add the appliances you use every day and let SolarWise
+                        estimate your daily and monthly electricity consumption.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Calculator Section -->
+
+        <section class="calculator-section">
+
+            <div class="container calculator-layout">
+
+                <!-- ADD APPLIANCE  -->
+
+                <div class="calculator-card">
+
+                    <div class="card-header">
+
+                        <div>
+                            <h2>Add an Appliance</h2>
+
+                            <p>
+                                Enter the details of an appliance you use.
+                            </p>
+                        </div>
+
+                        <i class="ph ph-plug card-header-icon"></i>
+
+                    </div>
+
+
+                    <form id="appliance-form">
+
+                        <!-- Appliance -->
+
+                        <div class="form-group">
+
+                            <label for="appliance">
+                                Appliance
+                            </label>
+
+                            <select id="appliance" required>
+
+                                <option value="">
+                                    Select an appliance
+                                </option>
+
+                                <option value="TV">
+                                    Television
+                                </option>
+
+                                <option value="Fan">
+                                    Fan
+                                </option>
+
+                                <option value="Refrigerator">
+                                    Refrigerator
+                                </option>
+
+                                <option value="Laptop">
+                                    Laptop
+                                </option>
+
+                                <option value="Light Bulb">
+                                    Light Bulb
+                                </option>
+
+                                <option value="Air Conditioner">
+                                    Air Conditioner
+                                </option>
+
+                                <option value="Washing Machine">
+                                    Washing Machine
+                                </option>
+
+                                <option value="Microwave">
+                                    Microwave
+                                </option>
+
+                                <option value="Water Pump">
+                                    Water Pump
+                                </option>
+
+                                <option value="Iron">
+                                    Electric Iron
+                                </option>
+
+                                <option value="Other">
+                                    Other
+                                </option>
+
+                            </select>
+                            <small class="input-error" id="appliance-error"></small>
+                        </div>
+
+
+                        <!-- Power -->
+
+                        <div class="form-group">
+
+                            <label for="power">
+                                Power Rating
+                                <span>(Watts)</span>
+                            </label>
+
+                            <div class="input-with-unit">
+
+                                <input
+                                    type="number"
+                                    id="power"
+                                    placeholder="e.g. 100"
+                                    min="1"
+                                    required
+                                >
+
+                                <span>W</span>
+
+                            </div>
+                            <small class="input-error" id="power-error"></small>
+                        </div>
+
+
+                        <!-- Quantity + Hours -->
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="quantity">
+                                    Quantity
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="quantity"
+                                    value="1"
+                                    min="1"
+                                    step="1"
+                                    required
+                                >
+                                <small class="input-error" id="quantity-error"></small>
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="hours">
+                                    Hours per Day
+                                </label>
+
+                                <div class="input-with-unit">
+
+                                    <input
+                                        type="number"
+                                        id="hours"
+                                        placeholder="e.g. 5"
+                                        min="0.1"
+                                        max="24"
+                                        step="0.1"
+                                        required
+                                    >
+
+                                    <span>hrs</span>
+
+                                </div>
+                                <small class="input-error" id="hours-error"></small>
+                            </div>
+
+                        </div>
+
+
+                        <!-- Add Button -->
+
+                        <button
+                            type="submit"
+                            class="add-appliance-btn"
+                        >
+
+                            <i class="ph ph-plus"></i>
+
+                            Add Appliance
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <!-- ================= SUMMARY ================= -->
+
+                <div class="summary-card">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <h2>Your Energy Summary</h2>
+
+                            <p>
+                                Your calculated energy usage.
+                            </p>
+
+                        </div>
+
+                        <i class="ph ph-chart-line-up card-header-icon"></i>
+
+                    </div>
+
+
+                    <!-- Daily -->
+
+                    <div class="summary-item">
+
+                        <div class="summary-icon">
+                            <i class="ph ph-sun"></i>
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Daily Consumption
+                            </span>
+
+                            <strong id="daily-energy">
+                                0.00 kWh
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Monthly -->
+
+                    <div class="summary-item">
+
+                        <div class="summary-icon">
+                            <i class="ph ph-calendar"></i>
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Monthly Consumption
+                            </span>
+
+                            <strong id="monthly-energy">
+                                0.00 kWh
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Tariff -->
+
+                    <div class="form-group tariff-group">
+
+                        <label for="tariff">
+                            Electricity Tariff
+                            <span>(₦ per kWh)</span>
+                        </label>
+
+                        <div class="input-with-unit">
+
+                            <input
+                                type="number"
+                                id="tariff"
+                                placeholder="Enter your tariff"
+                                min="0"
+                                step="0.01"
+                            >
+
+                            <span>
+                                ₦/kWh
+                            </span>
+                            <small class="input-error" id="tariff-error"></small>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Monthly Cost -->
+
+                    <div class="cost-box">
+
+                        <span>
+                            Estimated Monthly Cost
+                        </span>
+
+                        <strong id="monthly-cost">
+                            ₦0.00
+                        </strong>
+
+                    </div>
+
+                </div>
+
+                <div class="report-actions">
+
+                <button
+                    type="button"
+                    class="report-btn"
+                    id="print-report"
+                >
+                    <i class="ph ph-download-simple"></i>
+                    Download Report
+                </button>
+
+            </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= APPLIANCES ================= -->
+
+        <section
+            class="appliances-section"
+            id="appliances"
+        >
+
+            <div class="container">
+
+                <div class="section-heading-left">
+
+                    <div>
+
+                        <span class="section-badge">
+
+                            <i class="ph ph-list"></i>
+
+                            Your Appliances
+
+                        </span>
+
+                        <h2>
+                            Added Appliances
+                        </h2>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="clear-all-btn"
+                        id="clear-all-btn"
+                    >
+                        <i class="ph ph-trash"></i>
+                        Clear All
+                    </button>
+
+                    <span id="appliance-count">
+                        0 appliances
+                    </span>
+
+                </div>
+
+
+                <!-- Appliance Table -->
+
+                <div class="appliance-table-wrapper">
+
+                    <table class="appliance-table">
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    Appliance
+                                </th>
+
+                                <th>
+                                    Power
+                                </th>
+
+                                <th>
+                                    Quantity
+                                </th>
+
+                                <th>
+                                    Hours/Day
+                                </th>
+
+                                <th>
+                                    Daily Energy
+                                </th>
+
+                                <th>
+                                    Action
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="appliance-list">
+
+                        </tbody>
+
+                    </table>
+
+
+                    <!-- Empty State -->
+
+                    <div
+                        id="empty-state"
+                        class="empty-state"
+                    >
+
+                        <i class="ph ph-plug"></i>
+
+                        <h3>
+                            No appliances added yet
+                        </h3>
+
+                        <p>
+                            Add your first appliance above to start
+                            calculating your energy consumption.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SOLAR ESTIMATOR ================= -->
+
+        <section class="solar-estimator" id="solar-estimator">
+
+            <div class="container">
+
+                <div class="section-heading center">
+
+                    <span>
+                        <i class="ph ph-sun"></i>
+                        Solar Estimator
+                    </span>
+
+                    <h2>
+                        Explore Your
+                        <span>Solar System</span>
+                    </h2>
+
+                    <p>
+                        Based on your estimated daily energy usage,
+                        SolarWise can give you an approximate solar system size.
+                    </p>
+
+                </div>
+
+
+                <div class="solar-estimator-card">
+
+                    <!-- Solar Panel -->
+
+                    <div class="solar-result">
+
+                        <div class="solar-result-icon">
+                            <i class="ph ph-solar-panel"></i>
+                        </div>
+
+                        <div class="solar-result-content">
+
+                            <span>
+                                Estimated Solar Panel Capacity
+                            </span>
+
+                            <strong id="solar-capacity">
+                                0.00 kW
+                            </strong>
+
+                            <small>
+                                Approximate panel capacity required
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Battery -->
+
+                    <div class="solar-result">
+
+                        <div class="solar-result-icon">
+                            <i class="ph ph-battery-charging"></i>
+                        </div>
+
+                        <div class="solar-result-content">
+
+                            <span>
+                                Estimated Battery Capacity
+                            </span>
+
+                            <strong id="battery-capacity">
+                                0.00 kWh
+                            </strong>
+
+                            <small>
+                                Approximate battery storage required
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Inverter -->
+
+                    <div class="solar-result">
+
+                        <div class="solar-result-icon">
+                            <i class="ph ph-lightning"></i>
+                        </div>
+
+                        <div class="solar-result-content">
+
+                            <span>
+                                Estimated Inverter Capacity
+                            </span>
+
+                            <strong id="inverter-capacity">
+                                0.00 kW
+                            </strong>
+
+                            <small>
+                                Approximate inverter size
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="solar-note">
+
+                    <i class="ph ph-info"></i>
+
+                    <p>
+                        These figures are educational estimates. Actual solar
+                        system sizing depends on location, sunlight availability,
+                        appliance startup loads, battery specifications,
+                        system losses and other installation conditions.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= ENERGY BREAKDOWN ================= -->
+
+        <section class="energy-breakdown" id="energy-breakdown">
+
+            <div class="container">
+
+                <div class="section-heading center">
+
+                    <span>
+                        <i class="ph ph-chart-bar"></i>
+                        Energy Insights
+                    </span>
+
+                    <h2>
+                        Understand Where Your
+                        <span>Energy Goes</span>
+                    </h2>
+
+                    <p>
+                        See how much energy each appliance contributes
+                        to your daily electricity consumption.
+                    </p>
+
+                </div>
+
+
+                <div class="energy-breakdown-card">
+
+                    <div class="energy-chart-container">
+                        <canvas id="energy-chart"></canvas>
+                    </div>
+
+                    <div
+                        id="energy-breakdown-list"
+                        class="energy-breakdown-list"
+                    >
+                        <!-- JavaScript will insert appliances here -->
+                    </div>
+
+                    <div
+                        id="breakdown-empty"
+                        class="breakdown-empty"
+                    >
+                    <i class="ph ph-chart-bar"></i>
+
+                    <h3>No energy data yet</h3>
+
+                    <p>
+                        Add appliances above to see your energy breakdown.
+                    </p>
+                </div>
+
+            </div>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+
+                <a
+                    href="index.html"
+                    class="logo"
+                >
+
+                    <span class="logo-icon">
+
+                        <i class="ph ph-sun"></i>
+
+                    </span>
+
+                    <span class="logo-text">
+                        Solar<span>Wise</span>
+                    </span>
+
+                </a>
+
+                <p>
+                    Understand your energy.
+                    Power your future.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="calculator.html">
+                    Calculator
+                </a>
+
+                <a href="#appliances">
+                    My Appliances
+                </a>
+
+                <a href="index.html">
+                    Back to Home
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="container copyright">
+
+            <p>
+                © 2026 SolarWise.
+                Built for smarter energy planning.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/calculator.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/menu.js"></script>
+
+</body>
+</html>
